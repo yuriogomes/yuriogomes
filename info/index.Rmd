@@ -1,5 +1,5 @@
 ---
-title: "Nome_Aluno(a)"
+title: "Yuri de Oliveira Gomes"
 image: "logo.png"
 links:
   - label: GitHub
